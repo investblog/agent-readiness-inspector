@@ -71,6 +71,7 @@ FriendlyCrawler
 GPTBot
 GeistHaus-PageFetcher
 Gemini-Deep-Research
+GeneralRetrievalBot
 Google-Agent
 Google-CloudVertexBot
 Google-Extended
