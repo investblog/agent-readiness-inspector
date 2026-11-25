@@ -22,7 +22,7 @@ Reference
 Markdown for Agents
 Markdown for Agents
 Last updated
-Nov 9, 2026
+Nov 25, 2026
 |
 Copy as Markdown
 |
@@ -37,6 +37,7 @@ Content Signals Policy
 Output format
 YAML frontmatter
 JSON-LD
+Combine with Search for Agents
 How to enable
 Enable for specific subdomains or paths
 Enable for specific subdomains or paths
@@ -321,6 +322,12 @@ Example output:
 }
 }
 ```
+Combine with Search for Agents
+Search for Agents
+lets agents search your site's indexed content through an endpoint on your domain. It complements Markdown for Agents, which converts individual pages to Markdown on request.
+When both features are on, Markdown responses include search discovery metadata in YAML front matter. Agents can use this metadata to find relevant content instead of crawling individual pages. For the metadata format and request examples, refer to
+Discover the search endpoint
+.
 How to enable
 To enable Markdown for Agents for your zone in the dashboard:
 In the Cloudflare dashboard, select your zone and go to
@@ -802,6 +809,7 @@ Content Signals Policy
 Output format
 YAML frontmatter
 JSON-LD
+Combine with Search for Agents
 How to enable
 Enable for specific subdomains or paths
 Enable for specific subdomains or paths
