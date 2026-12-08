@@ -67,6 +67,7 @@ ExaUser
 FacebookBot
 Factset_spyderbot
 FirecrawlAgent
+FreeSerpAIBot
 FriendlyCrawler
 GPTBot
 GeistHaus-PageFetcher
