@@ -701,7 +701,11 @@ Get Started
 :
 1
 ,
+"totals"
+:
+[
 ...
+]
 }
 ],
 "totals"
@@ -897,7 +901,11 @@ Get Started
 :
 1
 ,
+"totals"
+:
+[
 ...
+]
 }
 ],
 "totals"
@@ -1074,7 +1082,7 @@ server
 "scopes_supported"
 :
 [
-"dev.ucp.shopping.checkout"
+"dev.ucp.shopping.checkout:manage"
 ],
 "response_types_supported"
 :
@@ -1116,7 +1124,11 @@ Get Started
 ,
 "permalink_url"
 :
-...
+"https://business.example.com/orders/order_123456789"
+,
+"currency"
+:
+"USD"
 ,
 "line_items"
 :
@@ -1188,7 +1200,6 @@ Get Started
 :
 "now"
 }
-...
 ],
 "events"
 :
