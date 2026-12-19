@@ -31,6 +31,7 @@ Channel3Bot
 ChatGLM-Spider
 ChatGPT Agent
 ChatGPT-User
+ClarityBot
 Claude-Agent
 Claude-Code
 Claude-SearchBot
@@ -147,6 +148,7 @@ QuillBot
 QwenBot
 Reflectionbot
 SBIntuitionsBot
+Scout
 Scrapy
 ScryBot
 SemrushBot-OCOB

@@ -23,6 +23,7 @@ Integrations
 Next steps
 View as Markdown
 LLM-optimized
+llms.txt
 The /llms.txt file, v2.1
 A proposal to standardise on using an
 /llms.txt
